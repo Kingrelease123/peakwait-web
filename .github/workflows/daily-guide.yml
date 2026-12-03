@@ -1,6 +1,6 @@
 name: Daily guide
 
-# Writes one new guide a day for peakwait.net/guides, checks it, builds the site and publishes it by
+# Writes two new guides a day (one per run) for peakwait.net/guides, checks it, builds the site and publishes it by
 # pushing to main (GitHub Pages serves main). See tools/write-guide.mjs for the checks. A guide that
 # fails them is not published and the run fails, so a red run here means "no guide today", never a
 # bad page.
@@ -11,6 +11,7 @@ name: Daily guide
 on:
   schedule:
     - cron: "40 12 * * *"   # every day, 12:40 UTC, early morning in the Rockies
+    - cron: "40 19 * * *"   # and again at 19:40 UTC, around midday (two a day since 2026-12-02)
   workflow_dispatch:
     inputs:
       slug:

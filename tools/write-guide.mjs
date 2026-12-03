@@ -81,7 +81,7 @@ const near = resorts
 facts += `Season status in the PeakWait app today for ${resort ? resort.state : "Colorado"} resorts. The note in brackets says how solid each one is. Never call a resort open, or give a date as the resort's, on our estimate alone:\n${near}\n`;
 
 // ── 3. Ask ───────────────────────────────────────────────────────────────────────────────────────
-const prompt = `Today is ${today}. Write one guide for peakwait.net/guides, the website of PeakWait, an iPhone app for ski lift waits.
+const prompt = `Today is ${today}. Write one guide for peakwait.net/guides, the website of PeakWait, an iPhone and Android app for ski lift waits.
 
 Topic: ${topic.topic}
 Angle: ${topic.angle}
