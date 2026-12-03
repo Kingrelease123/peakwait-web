@@ -81,7 +81,7 @@ const near = resorts
 facts += `Season status in the PeakWait app today for ${resort ? resort.state : "Colorado"} resorts. The note in brackets says how solid each one is. Never call a resort open, or give a date as the resort's, on our estimate alone:\n${near}\n`;
 
 // ── 3. Ask ───────────────────────────────────────────────────────────────────────────────────────
-const prompt = `Today is ${today}. Write one guide for peakwait.net/guides, the website of PeakWait, an iPhone app for ski lift waits.
+const prompt = `Today is ${today}. Write one guide for peakwait.net/guides, the website of PeakWait, an iPhone and Android app for ski lift waits.
 
 Topic: ${topic.topic}
 Angle: ${topic.angle}
@@ -101,6 +101,7 @@ Hard rules. A script checks every one and rejects the guide if any fails:
 - Never invent PeakWait statistics. Do not write "PeakWait data shows", "our users report", average waits in minutes from PeakWait, or anything like it. Waits in minutes are fine only as what skiers commonly say or what a source says.
 - No ticket prices.
 - Do not mention testers, beta, bugs, or anything not finished. Never mention who made PeakWait.
+- Never claim to have been there. Do not write "from standing in these waits", "when I skied it", "in my experience" or anything like it. "I read" is fine for a page you read today.
 - Bold only as a short label at the start of a list item, never for emphasis mid sentence.
 - Section html uses only <p>, <ul>, <ol>, <li>, <strong>, <h3> and <a href="https://...">. No other tags, no attributes except href.
 - Length: 1,000 to 1,800 words across dek, sections and FAQs. 5 to 7 sections. 4 to 6 FAQs.
