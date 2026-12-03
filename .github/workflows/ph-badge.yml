@@ -1,0 +1,49 @@
+name: Product Hunt badge
+
+# The home page shows a saved copy of the Product Hunt badge, so visitors'
+# browsers never call Product Hunt. A saved copy freezes its vote count, so
+# this job fetches a fresh one once a day and saves it when the count moved.
+# A failed or odd-looking fetch changes nothing.
+
+on:
+  schedule:
+    - cron: "15 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ph-badge
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the badge
+        run: |
+          set -euo pipefail
+          curl -sf --max-time 30 \
+            "https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1310358&theme=dark" \
+            -o /tmp/ph-badge.svg
+          # Only accept something that is plainly the badge.
+          head -c 200 /tmp/ph-badge.svg | grep -q "<svg"
+          grep -q "Product Hunt" /tmp/ph-badge.svg
+          [ "$(wc -c < /tmp/ph-badge.svg)" -lt 20000 ]
+          cp /tmp/ph-badge.svg assets/img/ph-badge.svg
+      - name: Save it when it changed
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- assets/img/ph-badge.svg; then
+            echo "Badge unchanged."
+            exit 0
+          fi
+          git config user.name "PeakWait site"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/img/ph-badge.svg
+          git commit -m "Refresh the Product Hunt badge count"
+          git pull --rebase
+          git push
