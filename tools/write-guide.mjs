@@ -147,7 +147,7 @@ const SCHEMA = {
 
 // ── 4. Checks ────────────────────────────────────────────────────────────────────────────────────
 const BLOCKED_HOSTS = [/reddit\./, /facebook\./, /instagram\./, /tiktok\./, /x\.com$/, /twitter\./, /google\./, /wikipedia\./, /peakwait\./];
-const BANNED = [/\bcommunity\b/i, /\blifestyle\b/i, /\bstoked?\b/i, /\bshred/i, /\bdisrupt/i, /\bai[- ]powered\b/i, /\bgapers?\b/i, /mountains are calling/i, /\bepic\b/, /\bin conclusion\b/i];
+const BANNED = [/\bcommunity\b/i, /\blifestyle\b/i, /\bstoked?\b/i, /\bshred/i, /\bdisrupt/i, /\bai[- ]powered\b/i, /\bgapers?\b/i, /mountains are calling/i, /\bepic\b/, /\bin conclusion\b/i, /\bmazes?\b/i];
 const INVENTED = [/peakwait(?:'s)? (?:data|users|reports|skiers|numbers|readings) (?:show|found|reveal|suggest|say)/i, /according to peakwait/i, /our (?:data|users|numbers) (?:show|say|found)/i];
 const ALLOWED_TAGS = new Set(["p", "ul", "ol", "li", "strong", "h3", "a"]);
 const strip = (s) => String(s).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
