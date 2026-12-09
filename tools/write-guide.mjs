@@ -232,7 +232,7 @@ for (let attempt = 0; attempt < 2; attempt += 1) {
   for (;;) {
     data = await callAnthropic({
       model: MODEL,
-      max_tokens: 16000,
+      max_tokens: 32000,
       tools: [{ type: "web_search_20250305", name: "web_search", max_uses: 8 }],
       output_config: { format: { type: "json_schema", schema: SCHEMA } },
       messages,
