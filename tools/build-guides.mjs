@@ -237,7 +237,7 @@ const ARTICLES = [
 <p>Open any ski forum in September and you'll find the same thread: "thinking of switching to Ikon, are the lines really that bad?" The answers flip every year. One season everyone flees Ikon for Epic, the next it reverses. That alone tells you something. The pass isn't the variable that matters.</p>` },
       { h2: "Why it's not really about the pass", html: `
 <p>Both passes concentrate demand the same way. They sell a whole season at a steep discount, so everyone buys one and everyone goes on the good days. The result is identical: weekends and powder days are packed, weekdays are calm. As the r/COsnow regulars put it, they're the same on the weekends.</p>
-<p>What actually drives your wait is the mountain and the timing. An Epic mountain like Vail on a powder Saturday and an Ikon mountain like Winter Park on a powder Saturday are both a maze. An Epic mountain like Keystone on a Tuesday and an Ikon mountain like Arapahoe Basin on a Tuesday are both wide open.</p>` },
+<p>What actually drives your wait is the mountain and the timing. An Epic mountain like Vail on a powder Saturday and an Ikon mountain like Winter Park on a powder Saturday are both a long wait. An Epic mountain like Keystone on a Tuesday and an Ikon mountain like Arapahoe Basin on a Tuesday are both wide open.</p>` },
       { h2: "Colorado, pass by pass", html: `
 <p>If you're picking for the Front Range, here's the rough lay of the land. Lineups shift a little season to season, so confirm before you buy.</p>
 <ul>
@@ -318,7 +318,7 @@ const ARTICLES = [
   <li>Check live waits before you commit to a lift, and know when to bail to a quieter pod.</li>
 </ul>` },
       { h2: "Where PeakWait fits", html: `
-<p>PeakWait covers Alta and Snowbird along with 90 other resorts. On a Little Cottonwood morning it shows which lifts are actually moving and points you to the best next chair, so the powder goes to your legs instead of the tram maze. And if the canyon is a disaster, "where to ski today" can tell you whether Big Cottonwood or a Park City mountain is the smarter call.</p>` },
+<p>PeakWait covers Alta and Snowbird along with 90 other resorts. On a Little Cottonwood morning it shows which lifts are actually moving and points you to the best next chair, so the powder goes to your legs instead of the tram wait. And if the canyon is a disaster, "where to ski today" can tell you whether Big Cottonwood or a Park City mountain is the smarter call.</p>` },
     ],
     faqs: [
       { q: "How bad are the lines at Alta and Snowbird on a powder day?", a: "On a storm weekend, rough. The canyon backs up for miles, parking fills, and the tram and base lifts see long waits at open. It settles by early afternoon, and weekdays are much calmer." },
@@ -406,13 +406,13 @@ const ARTICLES = [
     slug: "best-time-to-ski-avoid-crowds",
     title: "The Best Time to Ski to Avoid Crowds in 2026",
     description:
-      "The day, the hour, and the dates that decide whether you ski powder or stand in a maze. Here's when to go, when to arrive, and when to just stay home.",
+      "The day, the hour, and the dates that decide whether you ski powder or spend it waiting. Here's when to go, when to arrive, and when to just stay home.",
     h1: "The best time to ski to avoid crowds",
     readTime: "5 min",
     published: "2026-08-03",
     updated: "2026-08-03",
     keywords: "best time to ski to avoid crowds, best day to ski, least busy time to ski, when to ski no lines, avoid ski crowds",
-    dek: `Crowds at a ski resort aren't random. They run on a schedule you can game. Pick the right day, show up at the right hour, and dodge a handful of dates, and the same mountain that's a two hour maze on Saturday is a ghost town with your name on it.`,
+    dek: `Crowds at a ski resort aren't random. They run on a schedule you can game. Pick the right day, show up at the right hour, and dodge a handful of dates, and the same mountain that's a two hour wait on Saturday is a ghost town with your name on it.`,
     sections: [
       { h2: "The best day: weekday, then Sunday, then Saturday", html: `
 <p>This is the single biggest lever. A weekday is a different sport: first ten chairs with a buffer, empty groomers, no parking fight. If you're stuck with weekends, Sunday beats Saturday almost everywhere, because half the crowd skied Saturday and is nursing sore legs. Saturday, especially a sunny one after a storm, is the worst day of the week.</p>` },
@@ -458,7 +458,7 @@ const ARTICLES = [
   <li><strong>Morningside:</strong> the fixed grip triple serving the good stuff out back is beloved and slow. Regulars call it a necessary evil, "10 million people in line for a low speed triple." Great terrain, painful throughput.</li>
 </ul>` },
       { h2: "How to beat the gondola", html: `
-<p>Be booted and in the maze before it opens, or wait it out. The gondola line thins by late morning once the first wave is up. On a storm day, a lot of locals ride an alternate base lift to get up rather than default to the gondola with everyone else.</p>` },
+<p>Be booted and at the gondola before it opens, or wait it out. The gondola line thins by late morning once the first wave is up. On a storm day, a lot of locals ride an alternate base lift to get up rather than default to the gondola with everyone else.</p>` },
       { h2: "How to handle Morningside", html: `
 <p>Morningside is worth it, but time it. Hit it early before the crowd migrates out back, or later once the herd has moved on. In between, it's a long wait for a slow ride. If the line is a horror, there's plenty of tree skiing off the faster lifts that stays quieter.</p>` },
       { h2: "The Steamboat playbook", html: `
@@ -474,7 +474,7 @@ const ARTICLES = [
     faqs: [
       { q: "How bad are the lift lines at Steamboat?", a: "On powder and holiday mornings, the base gondola and the Morningside lift can run 30 minutes or more. The rest of the mountain and the tree skiing stay more manageable, and weekdays are much quieter." },
       { q: "Why is the Morningside lift at Steamboat so slow?", a: "It's a fixed grip triple serving popular terrain, so it's low throughput for high demand. Locals treat it as a necessary evil and time their laps to the start or end of the day." },
-      { q: "What's the best way to beat the Steamboat gondola line?", a: "Be in the maze before it opens, or wait for the late-morning lull. On storm days, use an alternate base lift instead of defaulting to the gondola." },
+      { q: "What's the best way to beat the Steamboat gondola line?", a: "Be at the gondola before it opens, or wait for the late-morning lull. On storm days, use an alternate base lift instead of defaulting to the gondola." },
       { q: "When is Steamboat least crowded?", a: "Weekdays and non-holiday periods. Avoid holiday weeks and the first sunny days after a storm. Live waits show the real picture on any given day." },
     ],
     cta: { h: "Route around the Steamboat lines", p: `See live Steamboat waits and the best next chair before you commit to the gondola or Morningside.` },
@@ -533,7 +533,7 @@ const ARTICLES = [
       { h2: "The problem is geography, not volume", html: `
 <p>Breck sells a lot of tickets, but that is not why you end up waiting. The reason is that five peaks funnel into a small number of base-area lifts, and everybody uses them in the same forty minutes.</p><p>Peak 8 is the main event. On a weekend morning the crowd stacks at the Colorado SuperChair and the Peak 8 SuperConnect, because those two are how you get from the base to everything worth skiing. Down in town, the BreckConnect Gondola gathers a second crowd of people who parked in Breckenridge and now need to get to Peak 8 at all. Beaver Run SuperChair takes the overflow from the Peak 9 side, and Rocky Mountain SuperChair takes whatever is left.</p><p>Those four are where your day gets eaten. Falcon, Mercury, Kensho, Independence and Zendo all exist, and on the same morning several of them are turning with nobody on them.</p>` },
       { h2: "The morning window, honestly", html: `
-<p>The stack builds from about 9:00 and clears around 10:30. That is a real ninety-minute window, not a rumor, and it is the single biggest variable in your day. Skiers who are on a lift by 8:45 essentially skip it. Skiers who show up at 9:20 pay for it twice, once at the gondola and again at the top.</p><p>If you cannot get there early, the fix is not to go faster. It is to start somewhere else. Peak 9 from the Quicksilver SuperChair side, or the Peak 7 lifts, will both put you on snow while the Peak 8 base is still a maze.</p>` },
+<p>The stack builds from about 9:00 and clears around 10:30. That is a real ninety-minute window, not a rumor, and it is the single biggest variable in your day. Skiers who are on a lift by 8:45 essentially skip it. Skiers who show up at 9:20 pay for it twice, once at the gondola and again at the top.</p><p>If you cannot get there early, the fix is not to go faster. It is to start somewhere else. Peak 9 from the Quicksilver SuperChair side, or the Peak 7 lifts, will both put you on snow while the Peak 8 base is still packed.</p>` },
       { h2: "Where people go wrong at the top", html: `
 <p>The second bottleneck of the day is the Imperial SuperChair. It is the highest chairlift in North America, it accesses the terrain everyone photographs, and it has a fraction of the capacity of the chairs feeding it. On a bluebird weekend it can hold a wait long after the base areas have cleared out, and it is not unusual for it to be the only significant wait on the mountain by noon.</p><p>The Horseshoe Bowl T-Bar next to it moves people in smaller numbers but keeps turning. If the Imperial queue is deep and you can ride a T-bar, you are usually better off.</p>` },
       { h2: "The lifts nobody talks about", html: `
@@ -620,7 +620,7 @@ const ARTICLES = [
       { h2: "Afternoon: the back door", html: `
 <p>This is the wait Keystone is known for among people who ski it a lot, and it is invisible in the morning. From about 2:00 the far lifts start closing and everyone in the Outback has to climb out. Wayback is the only way. It backs up. Then Santiago and the Outpost Gondola back up, because everyone who rode Wayback now needs to get over North Peak. Then the top of Dercum gets busy with people picking a way down.</p><p>You cannot skip this by skiing faster. You skip it by leaving the back earlier than you want to, or by not being there at all. Skiers who move to Ruby or the front side by 1:30 miss the whole thing and get a quiet last hour on groomers while the Outback crowd stands still.</p><p>One consolation: the front of Dercum has night skiing, the most of any resort in Colorado, so the front side lifts keep turning after the back has shut. If you are on the front at 3:30, your day is not over.</p>` },
       { h2: "Early season is its own animal", html: `
-<p>Keystone opens earlier than almost anyone in Colorado, and it does it with a ribbon. One run, one or two lifts, and every skier who could not wait for winter on the same chair. The wait on those days has nothing to do with attendance and everything to do with the fact that there is one lift. It does not matter which base you pick, because only one is open. The honest advice is to go on a weekday or accept the maze as the price of November turns.</p><p>The Outback and Bergman Bowl open well into the season, and a lot of the mountain's capacity is behind them. Until they open, the whole crowd is on Dercum and North Peak, and the back door wait arrives earlier in the afternoon.</p>` },
+<p>Keystone opens earlier than almost anyone in Colorado, and it does it with a ribbon. One run, one or two lifts, and every skier who could not wait for winter on the same chair. The wait on those days has nothing to do with attendance and everything to do with the fact that there is one lift. It does not matter which base you pick, because only one is open. The honest advice is to go on a weekday or accept the wait as the price of November turns.</p><p>The Outback and Bergman Bowl open well into the season, and a lot of the mountain's capacity is behind them. Until they open, the whole crowd is on Dercum and North Peak, and the back door wait arrives earlier in the afternoon.</p>` },
       { h2: "What actually helps", html: `
 <ul>
   <li><strong>Start at Mountain House on a weekend.</strong> Peru Express is short because it is unglamorous.</li>
