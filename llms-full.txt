@@ -2615,6 +2615,51 @@ A: Yes. The resort says weather changes to lift hours are posted in real time. W
 
 ---
 
+# Why Lift Opening Times Change and Why Lifts Stay Closed
+By Herb Sendit · December 14, 2026 · https://peakwait.net/guides/why-lift-opening-times-change/
+
+The hours on the sign are what the resort hopes to do, not a contract. Wind, avalanche work after a storm, ice on the haul rope and too few lift operators all push first chair back or pull last chair forward, and the upper lifts feel it first. Here is why it happens and how to check a lift before you walk to it.
+
+## The posted hour is a plan
+Every resort posts hours, and every one of them comes with fine print. Winter Park lists lift hours of 9 a.m. to 4 p.m. on weekdays and 8 a.m. to 4 p.m. on weekends from December 5, then adds that the hours are subject to weather and conditions. Wolf Creek says its lifts normally open at 8:30 a.m. but may open at 9 a.m. early in the season or during a big storm cycle. Read those hours the way you read a flight schedule. The resort wants to hit them, and most days it does. On the days it does not, the cause is almost always one of five things: wind, avalanche work, ice, people or the calendar. Each one hits some lifts harder than others, which is why you can see a gondola loading while the chair above it sits still.
+
+## Wind: calm at the base, closed at the top
+Wind is the big one, and the base is a terrible place to judge it. Monarch Mountain explains on its wind hold page that once winds reach the 60 mph range from any direction, you should expect some lifts to close and a real chance that all of them are affected. Monarch also says its Breezeway lift is almost always the first to go on blustery days with southwest wind. It is not only speed. Palisades Tahoe says on its operations blog that crews weigh wind direction and strength, how the chairs actually swing, and the forecast. If the wind is already high and the forecast says it will build, they may not even try. If it is marginal and expected to ease, they put the lift on a hold and watch. Ski Vermont makes the same point about direction relative to the lift, which is why a lift tucked into trees can spin while an exposed one next door stays parked. One more detail that matters when you are choosing a lift. A wind guide I read says open chairs usually go on hold at lower gusts than modern gondolas, and surface lifts can keep running when every aerial lift is stopped. Gusts matter more than the average the forecast shows.
+
+## After a storm: avalanche work and digging out
+Fresh snow is why you came, and it is also why first chair slips. Palisades Tahoe says neither Squaw Valley nor Alpine Meadows has a lift that can run after significant snowfall without avalanche hazard work first. That means patrol is out with explosives and ski cuts before you are out of the parking lot. Mammoth Mountain spelled out its approach in a 2026 post . During a storm and the day after, lifts are not expected to spin before 9 a.m. Patrol opens the lower mountain first and only then turns to the upper lifts. SFGate described the same morning routine in a report on Mammoth: lift crews dug out chairlifts while patrol did snow safety work. So on a powder morning, expect the base lifts to start first and the lifts that reach the best snow to start last. That order is deliberate. It is not the resort being slow.
+
+## Ice and staffing: the two nobody sees
+Rime ice does not show up in a snow report, but it can hold a lift for hours. Diamond Peak describes its Crystal Express routine . Crews knock ice off the grips and haul rope with special hammers, and on a storm day that means touching 103 grips and almost 3,000 meters of rope. If the storm is still building ice, the job can take hours. The San Francisco Chronicle reported that a crew of up to 15 worked around the clock for 24 hours to de-ice Grandview at Sierra-at-Tahoe. Then there are people. Lifts need operators, mechanics and patrol, and a lift without enough of them stays closed. The Colorado Sun reported in a winter of labor shortages that Crested Butte opened its East River lift but did not have enough lift operators to keep Teocalli running too. That was a particularly short-staffed season. The lesson still holds on any busy day: a lift can be fine mechanically and still not spin.
+
+## Upper lifts, weekends and early season
+Upper lifts open later because the terrain above them needs the most checking, and they close earlier because the last riders need time to ski down before dark. You can see it in the posted hours. Aspen Mountain's lift status page lists the mountain at 9 a.m. to 3:30 p.m., with the Silver Queen Gondola and Ajax Express on that schedule and the upper mountain F.I.S. lift listed 9 a.m. to 3 p.m. Half an hour is the difference between one more lap and a long walk. Weekdays and weekends differ for a simple reason. Resorts staff for the crowd they expect. Winter Park opens lifts an hour earlier on Saturdays and Sundays, and weekdays stay at 9 a.m. Early season is the least predictable stretch. The Denver Gazette reported that Telluride moved its opening from November 26 to December 5 and then to December 11 because of warm weather. Its gondola was already running, but the mountain stayed closed until the lifts spun. Wolf Creek opened for the season and then closed the next day, November 1, because of flooding, and CBS Colorado reported that it reopened for a weekend with five lifts running 9 a.m. to 4 p.m. Today, PeakWait shows Colorado resorts such as Winter Park and Telluride as open for the season, with lifts closed for the night, and Silverton Mountain as opening December 31, a date the resort announced. Its lift is scheduled to start at 9 a.m., and guided guests are asked to be at the base by 8:15 a.m., according to Unofficial Networks. Treat every date as the resort's current plan and check the resort's own site if anything has changed.
+
+## How to tell if a lift is running before you walk to it
+Moving chairs are not proof of an open lift. The Manual notes that at opening time empty chairs can keep climbing while staff announce a wind hold. If you see empty chairs and nobody loading, you are looking at a lift that is turning, not a lift that is open. Status page: Check the resort's lift status page for the lift name and a time stamp. A status from 7 a.m. tells you little at 10. Base lift first: If the lift to the top is on hold, the base lifts are usually the ones carrying everybody else, and the waits there will show it. The mountain itself: Look at the loading station. Chairs with no one loading, a closed gate or staff turning skiers around mean you should stop walking. Look at wind and storm news before you leave, too. Gusty days and day-after-storm mornings are when the upper lifts are least likely to run on time.
+
+## What to actually do on the day
+Plan two lifts: Pick a base lift you can ride if the top one is held, and keep the upper mountain for after 10 a.m. on storm and wind days. Be ready to leave the upper mountain by 2:30 p.m. Check before you walk: Open PeakWait to see which lifts are open and how fresh each report is. Skiers report waits as Moving, Short, Busy or Long, so a lift showing Moving from a few minutes ago is a better bet than a status from breakfast. Report what you see: If a lift is stopped or a wait has built up, report it in the app. Reporting and checking lifts are free, and PeakWait Plus ranks where to ski across nearby resorts by snow and waits when your first choice is on hold.
+
+## FAQ
+Q: Why did the lift not open at the posted time?
+A: Posted hours are a plan, and the usual reasons they slip are wind, avalanche work after a storm, ice on the lift, too few staff or early-season conditions. Check the resort's lift status page for the specific lift.
+
+Q: How long does a wind hold last?
+A: There is no set length. Palisades Tahoe says it watches the forecast and the way chairs swing, and it may wait and see if winds are marginal and expected to drop. If wind is strong and rising, the lift can stay closed.
+
+Q: Is a lift open if the chairs are moving?
+A: Not necessarily. Chairs can keep moving empty during a wind hold while no one is allowed to load. Look for staff at the loading station and a current status.
+
+Q: Do upper lifts always open later than base lifts?
+A: Not always, but after a storm it is common. Mammoth Mountain says it opens the lower mountain first and gets to the upper lifts last, and resorts such as Aspen Mountain also list earlier closing times for some upper lifts.
+
+Q: Why do weekend hours differ from weekdays?
+A: Resorts staff for the expected crowd. Winter Park, for example, opens lifts at 8 a.m. on weekends and 9 a.m. on weekdays, and some resorts also change their last chair times by day.
+
+
+---
+
 # Winter Park Lift Hours: Opening and Closing Times
 By Herb Sendit · December 9, 2026 · https://peakwait.net/guides/winter-park-lift-hours/
 
