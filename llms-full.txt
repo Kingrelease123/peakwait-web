@@ -2921,6 +2921,48 @@ A: CDOT guidance as relayed by a travel site says to go west before 7 a.m. or af
 
 ---
 
+# Wind Holds and Lift Delays: Why Your Lift Stopped
+By Herb Sendit · December 28, 2026 · https://peakwait.net/guides/mountain-weather-lift-holds/
+
+A stopped lift is rarely random. Wind, rime ice, avalanche control and plain broken parts each follow their own logic, and each one hints at when the chair will turn again. Here is how to read the stop, and where the crowd goes when your lift is the one that quit.
+
+## Wind holds are a lift by lift call
+A wind hold is a judgment call, and it gets made one lift at a time. The Great North American Ski Adventure says there is no official wind speed that closes a lift. Managers weigh speed, gusts, direction, how the wind affects getting on and off the chair, and whether the storm might get worse, with ski patrol heavily involved. OutdoorAdvice puts the reason plainly. Wind that swings the chairs makes loading and unloading unsafe. That is how you end up with one chair parked and the next one loading like nothing happened. Monarch Mountain wrote that its Breezeway Lift is almost always the first to close on a blustery day with southwest wind. It also gave rough numbers. At 60 mph or more from any direction, expect some lifts to close. Past 70 mph, it says closing all of them is almost guaranteed. Those are one resort's numbers, so use them for scale and not as a rule. Which lifts hang on longest OutdoorAdvice says surface lifts such as T-bars and magic carpets may keep running in wind that would close a chairlift. Gondolas are often less affected, but the same page says they can still close in extreme conditions. So the low, slow stuff is your fallback on a windy day. When does it restart Nobody can give you a time, because the crew is watching a forecast and not a clock. Palisades Tahoe's director of lift maintenance described the logic this way. If the wind is marginal and the forecast says it will ease, the crew waits and watches, and may open the lift on wind hold. If the wind is already high and expected to build, that lift may stay closed. So a hold under easing wind has a real shot at ending. A hold with a storm still building usually means plan B. Ski Area Management reports that crews at Whiteface and Sunday River wait as long as possible before shutting lifts down for the day. A lift that is only paused is worth a quick recheck. One that has been called for the day is not.
+
+## De-icing: why the upper lifts are late after a storm
+Storms with wind and moisture can coat a lift in rime ice. Diamond Peak explains that it builds on the carriers, grips, haul rope and tower parts, and all of it has to come off before the chair can run safely. Crews knock ice loose with special hammers, spray deicer inside the terminals and watch the computers for faults. Then they run a slow lap to check chair spacing. Diamond Peak says this can take hours, especially if the storm is still building ice while the crew works. Palisades Tahoe gave a real example from a storm day. It took four hours to break its Gold Coast lift free and get it spinning. On another morning, its crew expected most lower mountain lifts to open at 9 a.m. and said lifts reaching the upper mountain would be late while they de-iced. That is the pattern to plan around. Low chairs first, high chairs later, and the low chairs carry everybody in the meantime.
+
+## Avalanche work: the lift spins but the ridge does not
+On a big snow morning, a chair can be running while the terrain above it is still closed. Patrol has to finish control work before that terrain opens, and anything that pulls them off the schedule pushes the opening back. Aspen Daily News told of a slide in the closed Super 8 Gully on Aspen Mountain. Patrol paused its regular control work above Spar Gulch to check whether anyone was caught, and spent about an hour using probes and avalanche dogs. Spar Gulch stayed closed for part of the morning , Copper Bowl for a shorter stretch, and the paper reported longer than usual waits at Ajax Express. Arapahoe Basin had a different version. Summit Daily reported that the Widowmaker slide, triggered during CDOT mitigation work, covered US Highway 6 and delayed the opening. To make up for it, A-Basin kept the Lenawee Mountain Lift and the Pallavicini Lift open roughly 15 to 30 extra minutes. Steamboat has also said that skiers ducking ropes put patrol at risk and delay the work of getting terrain open, according to TravelPulse. Closed means closed, and it also means later for everyone else.
+
+## Mechanical stops are the ones with no ETA
+A breakdown is the hardest stop to read. At Whitefish Mountain Resort last January, Chair 1 stopped on a Friday morning. Staff got it spinning briefly and it stopped again. The Flathead Beacon reported that the resort lowered between 150 and 200 riders with ropes, with no injuries, and that everyone was off by 1:47 p.m. SnowBrains added that several lifts were temporarily shut down to free up people for the evacuation. The lesson is simple. A lift that restarts and stops again is not coming back soon, and a big stop can take its neighbors down too. Not every stop is a failure of the machine. Powder reported that a snowcat made contact with a Lift 1 tower at Purgatory on the night of December 19, and the lift stayed closed while engineers checked the tower alignment. As of December 21, nine of 12 lifts were running, and Powder said Lift 6 and the new Colorado Couloir were not open. The resort told guests to plan extra time at the base area and watch its live lift updates. PeakWait lists Purgatory as open for the season, based on a date the resort itself published. Those stories are about a week old and I could not confirm what Lift 1 is doing today, so check Purgatory's own site before you drive.
+
+## Where the crowd goes when a lift stops
+Every stop becomes a crowd problem somewhere else. The Great North American Ski Adventure notes that closures create long waits at the lifts still open, and that wind often takes out the most advanced terrain first. Aspen's Ajax Express morning is the small version. Purgatory telling people to budget extra base area time is the big one. Here is how it usually plays out: Wind hold: Everyone drops to the lower mountain, so the chairs near the base fill up. Surface lifts that keep running take some of the spillover. De-icing: The low chairs open first, and everyone funnels through them until the upper lifts spin. Avalanche work: The one or two lifts that open get the whole powder crowd. Mechanical stop: The nearest lift to the dead one takes the hit, and if patrol is pulled to a rescue, neighbors can close too. When a hold ends, everyone who bailed heads back at once. Expect the first lift to reopen to have a wait for a while.
+
+## What to actually do when your lift stops
+You cannot make the wind ease, but you can stop being the 200th person standing at the obvious backup chair. Before you leave the base: Read the resort's own lift status page for holds, de-icing and avalanche notes, then open PeakWait to see which lifts are open and how fresh the latest rider reports are. When your chair stops: Do not walk to the nearest alternate by reflex. Compare the Moving, Short, Busy and Long reports on the other lifts, and let the app point you to the best next chair. Report what you see yourself. It is free to check lifts and report waits. When the whole mountain is on hold: PeakWait Plus ranks where to ski today across nearby resorts by snow and waits, so you can decide whether to wait it out or drive to a resort that is spinning.
+
+## FAQ
+Q: How long does a ski lift wind hold last?
+A: There is no fixed time. Resorts weigh wind speed, direction and the forecast. Palisades Tahoe says it may wait and watch when wind is marginal and expected to ease, but may keep a lift closed when wind is high and expected to build. Check the resort's lift status page for updates.
+
+Q: Why is one lift closed for wind while the next one runs?
+A: Holds are made lift by lift. Monarch Mountain says its Breezeway Lift is usually the first to close in southwest wind, and managers also weigh gusts and wind direction. Surface lifts may keep going when chairlifts stop.
+
+Q: Why do the upper lifts open late after a storm?
+A: Two things stack up. Crews may need to de-ice rime from the haul rope, grips and towers, and patrol may need to finish avalanche control before terrain opens. Palisades Tahoe has opened lower mountain lifts first while upper lifts waited on de-icing.
+
+Q: What happens if a chairlift stops while I am on it?
+A: Most stops are short, but if a lift cannot restart, staff can lower riders with ropes and harnesses. At Whitefish, more than 40 employees took part in the Chair 1 evacuation and no injuries were reported. Stay seated and follow staff instructions.
+
+Q: If one lift is closed, is the whole resort closed?
+A: Not usually. After the Purgatory Lift 1 tower contact, reports said nine of 12 lifts were still running. Check the resort's own site for the current lift count.
+
+
+---
+
 # New Year's Skiing in Colorado: What's Open and Which Day to Go
 By Herb Sendit · December 5, 2026 · https://peakwait.net/guides/new-years-skiing-colorado/
 
