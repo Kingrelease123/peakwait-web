@@ -3260,6 +3260,48 @@ A: No, as long as you are actually alone and you wait your turn in it. It helps 
 
 ---
 
+# Snowbasin Lift Waits: Short Waits vs the Cottonwoods
+By Herb Sendit · December 29, 2026 · https://peakwait.net/guides/snowbasin-lift-lines/
+
+Snowbasin sits above Huntsville, about 35 miles north of Salt Lake City, and it leans on two gondolas and a tram instead of a pile of slow chairs. That layout is a big part of its reputation for short waits. Here is how the lifts fit together, where the waits still show up, and how it compares to the Cottonwoods on a busy day.
+
+## Is Snowbasin open right now?
+Start here, because the data disagrees with itself. The PeakWait app today shows Snowbasin as expected to open around Nov. 20, with nothing confirmed. That is our estimate only. It is not a date from the resort and it is not proof that anything is running. The news says something different. ABC4 reported that Snowbasin held its opening day on Friday, Nov. 27, 2026, at 9 a.m. with four lifts. That still does not tell you what is turning today, so open the resort's mountain report before you drive up. For comparison, the app shows lifts running today at Alta, Snowbird, Brighton and Solitude. Those four are confirmed by the resorts' own lift feeds or by skiers on the hill.
+
+## Why the lifts here feel different
+Snowbasin hosted the 2002 Olympic alpine races, and the lift system still shows it. The app tracks 13 lifts here, and the ones that matter most are the Needles Express Gondola, the Strawberry Express Gondola and the Allen Peak Tram. The mountain splits into three zones: Needles, Strawberry, and John Paul with Allen Peak. The Needles Gondola climbs 2,472 vertical feet from the base, which the resort says is the most continuous vertical in Utah. The Strawberry Gondola serves the Strawberry side, and the DeMoisy Express chair sits near its bottom terminal. Visit Ogden says DeMoisy takes about ten minutes to ride. The Becker chair used to be a 1986 triple. The resort replaced it with a detachable quad that moves about 1,800 riders an hour and takes about six minutes. The resort also put RFID scanners on its lifts, so nobody digs a pass out of a pocket at the gate. Fun detail: I read that each Strawberry cabin is dedicated to a country from the 2002 Games. You will have time to look for yours.
+
+## Where the waits still form
+Short does not mean never. Here are the spots people point to. Needles Gondola: Visit Ogden says it can back up on busy days. It is the lift most people ride first from the base. On recent opening days the resort has let people camp overnight in front of it. Allen Peak Tram: MountainMap says tram waits can build around midday. Strawberry Gondola: Powder Hounds says it frequently goes on wind hold. When it does, skiers pile onto other lifts, so waits can move around. That last point is why a single wait number for the whole resort is not very useful. The Needles side can be busy while Strawberry is empty, or the other way around.
+
+## Snowbasin vs the Cottonwoods
+The Cottonwoods are Alta and Snowbird in Little Cottonwood, plus Brighton and Solitude in Big Cottonwood. They get more snow. One ranking site says Snowbasin gets 20 to 30 percent less precipitation than the Salt Lake side. The same site calls Snowbasin a lot less crowded than the Cottonwoods and Park City. The catch is the canyons themselves. The Salt Lake Tribune reported that Cottonwood parking lots routinely filled by 10 a.m. on busy winter days. When Little Cottonwood closes for avalanche control, skiers can detour about 40 minutes to Snowbasin or Deer Valley. A resort rep told the Tribune that Snowbasin adds staff on those days. So the pattern is simple. On a normal day, Snowbasin tends to be the easier mountain for lift lines. On a day the canyons shut down, expect a crowd of Salt Lake skiers to arrive. Weekdays and weekends matter too. A Tuesday and a holiday Saturday are not the same mountain. Passes help you mix them up. The full Ikon Pass gets seven days at Snowbasin and unlimited days at Solitude. The Mountain Collective gets two days at Snowbasin.
+
+## Getting there and parking
+Snowbasin is reached from Trapper's Loop, SR-167, or through Ogden Canyon on SR-39. The resort worked with UDOT on a new traffic pattern at the Trapper's Loop and Snowbasin Road intersection, so cars from both directions can turn at the same time. Parking is free with no reservations. UDOT lists five parking locations, with free shuttles from the farther lots. Earl's lots A through E, closest to the base, are reserved for cars with three or more people until 11 a.m. on weekends and holidays. On weekdays, Earl's lot A is the carpool lot. Overnight parking is not allowed. You can also skip the car. The UTA Ski Bus runs from Ogden and Davis County, with a stop in Huntsville at Anderson Cove.
+
+## What to actually do
+Before you drive: Check the resort's mountain report and the PeakWait app. The app shows which lifts are open and how fresh each wait report is. If a lift shows Long and the report is old, treat it as a guess. On the hill: Ride the Needles Gondola early if you want first tracks, or start on the Strawberry side if the Needles base is busy. Then use PeakWait to see the best next chair. Report Moving, Short, Busy or Long when you ride, because it takes five seconds. Getting in: On weekends, arrive before 11 a.m. or fill the car to three people for the closer lots. Allow extra time if the Cottonwood canyons are closed that day.
+
+## FAQ
+Q: Are Snowbasin lift lines shorter than Alta and Snowbird?
+A: Usually, according to the sources I read. One ranking site calls Snowbasin a lot less crowded than the Cottonwoods. That changes when the canyons close and skiers drive north, so check live wait reports for the day you go.
+
+Q: Which gondola should I ride first?
+A: The Needles Express Gondola and the Strawberry Express Gondola both leave the base area but land in different zones, per MountainMap. Pick the zone you want first. If the Needles side is busy, Strawberry is the other way up.
+
+Q: Does Snowbasin charge for parking?
+A: No. The resort offers free parking with no reservations, plus free shuttles from the farther lots. Earl's lots A through E are carpool only until 11 a.m. on weekends and holidays.
+
+Q: Which passes work at Snowbasin?
+A: Snowbasin is on the Ikon Pass and the Mountain Collective. The full Ikon Pass gets seven days there, and the Mountain Collective gets two. Check the pass sites for blackout dates and the current season.
+
+Q: What happens at Snowbasin when the Cottonwood canyons close?
+A: Expect more cars and longer waits. The Salt Lake Tribune reported that skiers can detour about 40 minutes to Snowbasin, and that the resort adds staff on those days.
+
+
+---
+
 # Snowbird vs Alta on a Busy Day: Tram, Collins and Lift Waits
 By Herb Sendit · November 11, 2026 · https://peakwait.net/guides/snowbird-vs-alta/
 
