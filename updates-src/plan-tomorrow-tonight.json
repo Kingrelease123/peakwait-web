@@ -1,0 +1,35 @@
+{
+ "slug": "plan-tomorrow-tonight",
+ "version": "1.9",
+ "date": "2026-12-29",
+ "title": "Plan Tomorrow Tonight",
+ "summary": "Once the lifts stop for the day, a mountain's page turns to tomorrow's weather and snow. You can also look back at when each lift ran today.",
+ "intro": "<p class=\"dek\">Tomorrow's ski day can start on the couch tonight. Here is what PeakWait 1.9 brings.</p>",
+ "sections": [
+  {
+   "h2": "Tomorrow, up top",
+   "html": "<p>After 5 PM at a mountain, once every lift has stopped, the top card on its page turns to tomorrow. Tomorrow's weather and snow come first. Then it tells you when lifts started today, straight from the resort's lift report.</p>"
+  },
+  {
+   "h2": "How today went",
+   "html": "<p>Tap <strong>How today went</strong> to open a timeline of when each lift ran today.</p>"
+  },
+  {
+   "h2": "Night skiing stays on today",
+   "html": "<p>At mountains with night skiing, today's card stays put while lifts are still running.</p>"
+  },
+  {
+   "h2": "Tomorrow near you",
+   "html": "<p>In the evening, the Resorts list shows <strong>Tomorrow near you</strong>: your closest mountains, with tomorrow's high and how many lifts ran today.</p>"
+  },
+  {
+   "h2": "Smart Pick looks ahead",
+   "html": "<p>At night, Smart Pick turns to tomorrow's pick.</p>"
+  },
+  {
+   "h2": "Sharper snow and picks",
+   "html": "<p>New snow now comes from government weather stations near each mountain. <strong>Where to ski</strong> weighs each mountain's size along with snow, waits and distance.</p>"
+  }
+ ],
+ "css": ""
+}
